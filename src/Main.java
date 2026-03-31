@@ -11,6 +11,7 @@ public class Main {
         zamowienie.dodajProdukt(p2);
         zamowienie.dodajProdukt(p3);
 
+
         System.out.println(klient);
         System.out.println(zamowienie);
         System.out.println("Łączna wartość: " + zamowienie.policzWartosc());

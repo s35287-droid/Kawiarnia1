@@ -11,7 +11,7 @@ public class Zamowienie {
         this.numerZamowienia = pobierzKolejnyNumer();
         this.klient = klient;
         this.produkty = new ArrayList<>();
-        this.oplacone = false; // Domyślnie zamówienie nie jest opłacone
+        this.oplacone = false;
     }
 
     public void dodajProdukt(ProduktMenu produkt) {

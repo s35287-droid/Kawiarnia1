@@ -51,6 +51,7 @@ public class ProduktMenu {
         if (o == null || getClass() != o.getClass()) return false;
         ProduktMenu that = (ProduktMenu) o;
         return Objects.equals(kod, that.kod);
+
     }
 
     @Override

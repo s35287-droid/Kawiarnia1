@@ -13,7 +13,6 @@ public class KlientKawiarni {
         this.email = email;
     }
 
-    // Metoda zwracająca pełne dane klienta
     public String pobierzPelneDane() {
         return idKlienta + " | " + imie + " " + nazwisko + " (" + email + ")";
     }
@@ -33,7 +32,6 @@ public class KlientKawiarni {
         if (this == o) return true;
         if (o == null || getClass() != o.getClass()) return false;
         KlientKawiarni that = (KlientKawiarni) o;
-        // Zgodnie z poleceniem: porównuje po idKlienta ALBO po emailu
         return idKlienta == that.idKlienta || Objects.equals(email, that.email);
     }
 
